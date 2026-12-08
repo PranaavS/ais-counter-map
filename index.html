@@ -476,6 +476,28 @@
       color: var(--text-primary);
     }
 
+    .panel-footer {
+      flex-shrink: 0;
+      padding: 10px 20px;
+      border-top: 1px solid var(--border);
+      background: var(--surface-subtle);
+      font-size: 11.5px;
+      color: var(--text-secondary);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .panel-footer a {
+      color: var(--color-river);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    .panel-footer a:hover {
+      color: var(--color-marker);
+    }
+
     /* ==========================================================================
        Bottom Timeline Controls
        ========================================================================== */
@@ -1179,6 +1201,11 @@
           <div class="legend-text">Illinois State Boundary</div>
         </div>
       </div>
+    </div>
+
+    <div class="panel-footer">
+      <span>Source Repository</span>
+      <a href="https://github.com/PranaavS/ais-counter-map" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
     </div>
   </aside>
 
